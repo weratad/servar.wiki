@@ -4,4 +4,8 @@
 
 หมายเหตุ อาจจะ error ตรง gzip on; ก็ #gzip on; ไปซะ 
 
+location ~ ^/(images/|img/|javascript/|js/|css/|stylesheets/|flash/|media/|static/|robots.txt|humans.txt|favicon.ico) {
+     # root /var/www; // ที่เก็บไฟล์
+    }
+
 https://www.digitalocean.com/community/tutorials/how-to-add-the-gzip-module-to-nginx-on-ubuntu-14-04
