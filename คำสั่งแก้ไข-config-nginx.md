@@ -4,4 +4,4 @@ sudo systemctl reload nginx
 
 Or
 
-sudo service nginx start
+sudo service nginx restart
