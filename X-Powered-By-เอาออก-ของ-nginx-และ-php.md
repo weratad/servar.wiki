@@ -8,7 +8,7 @@ https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-on-ubuntu-1
 
 http://serverfault.com/questions/189940/how-do-you-restart-php-fpm/506951
 
-เลือก รีโหลด ตาม php ที่ไช้
+เลือก รีโหลด รีสตาท ตาม php ที่ไช้
 
- ดูที่ expose_php ว่าเปน Off หรือไม่ 
+ กลับ ไป รัน info.php  ดูที่ expose_php ว่าเปน Off หรือไม่ 
 
